@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#c4c4c4">
+  <meta name="description" content="Kamal Hakim — engineering leadership, product thinking, and creative systems. A portfolio of technology, design direction, and ideas made tangible.">
+  <title>Kamal Hakim — Engineer. Builder. Product thinker.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="wordmark" href="#top" aria-label="Kamal Hakim home"><span class="mark">KH<span></span></span><span>KAMAL HAKIM</span></a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#profile">Profile</a><a href="#thinking">Prompt studio</a><a href="#experience">Experience</a>
+    </nav>
+    <a class="nav-contact" href="mailto:kamal.hakim@aexp.com">Let's talk <span>↗</span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><i></i><i></i></button>
+  </header>
+
+  <main id="top">
+     <section class="profile section-pad" id="profile">
+      <div class="section-kicker"><span>01</span><span>THE THROUGH-LINE</span></div>
+      <div class="profile-grid">
+        <h2>Technical depth.<br><span class="muted">Creative range.</span><br>Practical impact.</h2>
+        <div class="profile-text"><p class="large-copy">I connect the architecture underneath a product with the experience people actually use.</p><p>My work spans payment networks, wealth technology, platform reliability, cloud infrastructure, and AI-assisted engineering. I move comfortably between systems thinking and the details that make an idea useful: the interface, the workflow, the language, and the reason it should exist.</p><p>I'm interested in the full arc — from a rough prompt or whiteboard sketch to a documented, observable, production-ready system.</p><a class="arrow-link" href="#experience">A little more about my path <span>↘</span></a></div>
+      </div>
+      <div class="capability-strip"><div><span>01 / ENGINEER</span><strong>Distributed systems</strong></div><div><span>02 / DESIGNER</span><strong>Product direction</strong></div><div><span>03 / EXPLORER</span><strong>AI & prompt craft</strong></div><div><span>04 / BUILDER</span><strong>Ideas into prototypes</strong></div></div>
+    </section>
+
+    <section class="thinking section-pad" id="thinking">
+      <div class="section-kicker"><span>03</span><span>THE PROMPT STUDIO</span></div>
+      <div class="thinking-grid"><div><p class="eyebrow">CREATIVE DIRECTION, STRUCTURED</p><h2>A good prompt<br>is a <span class="gradient-text">design brief</span><br>with momentum.</h2><p class="thinking-intro">I use prompting to turn intent into direction: define the audience, establish constraints, set a visual language, and make the output actionable.</p><div class="prompt-principles"><span>01 / INTENT</span><span>02 / CONSTRAINTS</span><span>03 / AESTHETIC</span><span>04 / OUTPUT</span></div></div>
+        <div class="prompt-demo"><div class="demo-header"><span><i></i> PROMPT BUILDER / LIVE</span><span>KH—LAB 001</span></div><label for="prompt-type">START WITH A CREATIVE DIRECTION</label><select id="prompt-type"><option value="portfolio">Personal portfolio</option><option value="product">Digital product</option><option value="brand">Brand identity</option><option value="dashboard">Data experience</option></select><label for="prompt-tone">VISUAL LANGUAGE</label><select id="prompt-tone"><option value="minimal, editorial, and quietly futuristic">Quiet futurism</option><option value="bold, expressive, and experimental">Expressive / experimental</option><option value="precise, technical, and data-led">Technical / data-led</option><option value="warm, tactile, and human">Warm / human</option></select><label for="prompt-detail">THE IDEA</label><textarea id="prompt-detail" rows="3" placeholder="Describe the idea in a sentence...">A portfolio that makes engineering leadership feel tangible.</textarea><div class="generated-prompt" aria-live="polite"><span>GENERATED CREATIVE BRIEF</span><p id="generated-output">Create a personal portfolio with a clear editorial hierarchy, minimal interface, and quietly futuristic visual language. Use restrained color, purposeful motion, and precise typography. Make the experience feel confident, human, and easy to navigate.</p></div><button class="button button-light" id="copy-prompt">Copy creative brief <span>↗</span></button><span class="copy-status" id="copy-status" aria-live="polite"></span></div></div>
+    </section>
+
+    <section class="experience section-pad" id="experience">
+      <div class="section-kicker"><span>04</span><span>THE EXPERIENCE</span></div>
+      <div class="section-heading"><h2>Built across<br><span class="muted">industries & layers.</span></h2><p>Engineering leadership shaped by high-stakes systems, cross-functional delivery, and a bias toward making the complex work better.</p></div>
+      <div class="timeline">
+        <article class="timeline-item current"><div class="timeline-date">OCT 2024 — PRESENT</div><div class="timeline-main"><h3>American Express</h3><p class="role">Engineering Leader · SRE & Distributed Observability</p><p>Led platform modernization and observability initiatives, migrated enterprise repositories to GitHub Cloud, advanced OpenTelemetry instrumentation, and contributed to AI-assisted architecture and documentation workflows. Built monitoring capabilities supporting more than 40,000 transactions per day.</p><div class="tags"><span>Java</span><span>Python</span><span>OpenTelemetry</span><span>Grafana</span><span>AWS</span><span>GitHub Copilot</span></div></div><div class="timeline-index">01</div></article>
+        <article class="timeline-item"><div class="timeline-date">MAR 2022 — JUN 2024</div><div class="timeline-main"><h3>Wells Fargo</h3><p class="role">Lead Software Engineer · Wealth Investment Management</p><p>Led delivery of native wealth-management application capabilities, improved developer onboarding and test automation, and contributed to the WealthView investment-application patent concept.</p><div class="tags"><span>Java</span><span>Spring Boot</span><span>React Native</span><span>Kafka</span><span>Jenkins</span></div></div><div class="timeline-index">02</div></article>
+        <article class="timeline-item"><div class="timeline-date">OCT 2019 — OCT 2021</div><div class="timeline-main"><h3>Early Warning Services / Zelle</h3><p class="role">Lead Software Engineer</p><p>Implemented real-time payment messaging integrations, created enterprise payment-flow verification, and contributed to the Zelle Pay Code patent and product concept.</p><div class="tags"><span>Spring Boot</span><span>Java</span><span>SQL</span><span>Kafka</span><span>Docker</span></div></div><div class="timeline-index">03</div></article>
+        <details class="more-experience"><summary>Earlier experience <span>＋</span></summary><div class="earlier-grid"><div><b>Live Nation Entertainment</b><span>Senior Software Engineer · May 2019 – Sep 2019</span><p>Ticket marketplace and Kafka streaming architecture.</p></div><div><b>Allstate</b><span>Senior Software Engineer · Feb 2018 – Feb 2019</span><p>Application team leadership and operational visibility across 7,000+ endpoints, databases, and instances.</p></div><div><b>Choice Hotels International</b><span>Software Engineer III · Mar 2017 – Feb 2018</span><p>Web application delivery, fraud-audit workflows, and data processing.</p></div><div><b>Ticketmaster</b><span>Senior Software Engineer Manager · Mar 2013 – Mar 2018</span><p>Resale support tooling and automation platform development.</p></div><div><b>American Express</b><span>Software Engineer · Feb 2012 – Feb 2013</span><p>Campaign planning, executive reporting, and Hadoop implementation.</p></div></div></details>
+      </div>
+      <div class="education-row"><div><span class="micro-label">EDUCATION</span><strong>University of Phoenix</strong><span>Computer Science · 2000–2002</span></div><div><span class="micro-label">FOUNDATIONS</span><strong>Dunwoody Institute of Technology</strong><span>Computer Aided Drafting & Design · 1991–1992</span></div><div><span class="micro-label">CERTIFICATIONS</span><strong>AWS · Azure</strong><span>AWS Certified Developer · AWS Certified AI Practitioner · Microsoft Azure Certified Developer</span></div></div>
+    </section>
+
+    <section class="contact section-pad" id="contact"><div class="contact-glow"></div><a class="contact-email" href="mailto:kamal.hakim@aexp.com">kamal.hakim@aexp.com <span>↗</span></a></div></section></main>
+  <footer class="footer"><a class="wordmark" href="#top"><span class="mark">KH<span></span></span><span>KAMAL HAKIM</span></a><span> © <span id="year">2027</span></span><div><a href="https://www.linkedin.com/in/hakkm" target="_blank" rel="noreferrer">LINKEDIN ↗</a><a href="assets/kamal-hakim-cv.pdf" target="_blank" rel="noreferrer">RÉSUMÉ ↗</a></div></footer>
+</body>
+</html>
