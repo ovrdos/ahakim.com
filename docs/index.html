@@ -11,14 +11,13 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script src="script.js" defer></script>
+  <style> .align-left {position:relative;left:0px;}</style>
 </head>
 <body>
   <div class="grain" aria-hidden="true"></div>
   <header class="topbar">
     <a class="wordmark" href="#top" aria-label="Kamal Hakim home"><span class="mark">KH<span></span></span><span>KAMAL HAKIM</span></a>
-    <nav class="nav" aria-label="Main navigation">
-      <a href="#profile">Profile</a><a href="#thinking">Prompt studio</a><a href="#experience">Experience</a>
-    </nav>
+    <a class="nav-contact" href="#experience">Experience</a>
     <a class="nav-contact" href="mailto:kamal.hakim@aexp.com">Let's talk <span>↗</span></a>
     <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><i></i><i></i></button>
   </header>
@@ -31,12 +30,6 @@
         <div class="profile-text"><p class="large-copy">I connect the architecture underneath a product with the experience people actually use.</p><p>My work spans payment networks, wealth technology, platform reliability, cloud infrastructure, and AI-assisted engineering. I move comfortably between systems thinking and the details that make an idea useful: the interface, the workflow, the language, and the reason it should exist.</p><p>I'm interested in the full arc — from a rough prompt or whiteboard sketch to a documented, observable, production-ready system.</p><a class="arrow-link" href="#experience">A little more about my path <span>↘</span></a></div>
       </div>
       <div class="capability-strip"><div><span>01 / ENGINEER</span><strong>Distributed systems</strong></div><div><span>02 / DESIGNER</span><strong>Product direction</strong></div><div><span>03 / EXPLORER</span><strong>AI & prompt craft</strong></div><div><span>04 / BUILDER</span><strong>Ideas into prototypes</strong></div></div>
-    </section>
-
-    <section class="thinking section-pad" id="thinking">
-      <div class="section-kicker"><span>03</span><span>THE PROMPT STUDIO</span></div>
-      <div class="thinking-grid"><div><p class="eyebrow">CREATIVE DIRECTION, STRUCTURED</p><h2>A good prompt<br>is a <span class="gradient-text">design brief</span><br>with momentum.</h2><p class="thinking-intro">I use prompting to turn intent into direction: define the audience, establish constraints, set a visual language, and make the output actionable.</p><div class="prompt-principles"><span>01 / INTENT</span><span>02 / CONSTRAINTS</span><span>03 / AESTHETIC</span><span>04 / OUTPUT</span></div></div>
-        <div class="prompt-demo"><div class="demo-header"><span><i></i> PROMPT BUILDER / LIVE</span><span>KH—LAB 001</span></div><label for="prompt-type">START WITH A CREATIVE DIRECTION</label><select id="prompt-type"><option value="portfolio">Personal portfolio</option><option value="product">Digital product</option><option value="brand">Brand identity</option><option value="dashboard">Data experience</option></select><label for="prompt-tone">VISUAL LANGUAGE</label><select id="prompt-tone"><option value="minimal, editorial, and quietly futuristic">Quiet futurism</option><option value="bold, expressive, and experimental">Expressive / experimental</option><option value="precise, technical, and data-led">Technical / data-led</option><option value="warm, tactile, and human">Warm / human</option></select><label for="prompt-detail">THE IDEA</label><textarea id="prompt-detail" rows="3" placeholder="Describe the idea in a sentence...">A portfolio that makes engineering leadership feel tangible.</textarea><div class="generated-prompt" aria-live="polite"><span>GENERATED CREATIVE BRIEF</span><p id="generated-output">Create a personal portfolio with a clear editorial hierarchy, minimal interface, and quietly futuristic visual language. Use restrained color, purposeful motion, and precise typography. Make the experience feel confident, human, and easy to navigate.</p></div><button class="button button-light" id="copy-prompt">Copy creative brief <span>↗</span></button><span class="copy-status" id="copy-status" aria-live="polite"></span></div></div>
     </section>
 
     <section class="experience section-pad" id="experience">
